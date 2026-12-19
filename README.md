@@ -24,7 +24,6 @@
 | --- | --- | --- |
 | **[ALUXBOUND](https://aluxbound.com)** | Luxury travel platform &amp; no-code admin panel for destinations, enquiries, and payment links | Next.js, TypeScript, tRPC, Prisma, Neon, Turborepo |
 | **[SmartSodan](https://expertbridge.vercel.app)** *(MVPLabs)* | AI consulting SaaS with OpenAI + RAG chatbot, pgvector hybrid search, Stripe billing &amp; EN/JA/ZH i18n | Next.js 15, React 19, TypeScript, Supabase, Turborepo |
-| **Law Startup** *(Freelance)* | AI legal research platform with knowledge-graph search, document summarization &amp; Q&amp;A | Next.js, Node.js, PostgreSQL, Vector Search |
 | **[The SaaS Company](https://vimeo.com/1103378345?fl=pl&fe=vl)** *(MVPLabs)* | Developer self-service platform shipped in 45 days with Terraform parsing &amp; 30–40% faster builds | React Flow, LLMs, GitHub Apps, Turborepo |
 | **[Datasherlock](https://datasherlock-website.vercel.app/)** *(MVPLabs)* | Natural-language Text-to-SQL dashboard &amp; charts, packaged as a reusable React npm library | React, TypeScript, Text-to-SQL |
 
