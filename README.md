@@ -1,92 +1,69 @@
-### <div align="center">Hey 👋 Welcome to my GitHub Space! 🚀</div>
+<!-- 1. Waving Header Banner (Capsule Render) -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:5C258D,100:4389A2&section=header&reversal=false&text=Manav+Chillar&textBg=false&fontSize=56&fontColor=FFFFFF&fontAlign=50&fontAlignY=38&rotate=0&strokeWidth=0&desc=Full-Stack+%E2%80%A2+AI+Software+Engineer&descSize=20&descColor=E2E8F0&descAlign=50&descAlignY=60" width="100%" alt="Manav Chillar — Full-Stack & AI Software Engineer" />
+</p>
 
-### <div align="center">I'm <a href="https://manavchillar.vercel.app/">Manav</a> - Full Stack Developer & Tech Enthusiast 👨‍💻</div>
-
-- 🎓 Computer Science Graduate with a passion for building innovative solutions
-
-- 💻 Full-Stack Software Engineer crafting seamless web experiences with modern technologies
-
-- 🚀 Focused on developing scalable, performant applications and microservices
-
-- 🔐 Cybersecurity enthusiast with expertise in network security and penetration testing
-
-- 🌱 Constantly learning and exploring new technologies in the ever-evolving tech landscape
-
-- ⚡ When I'm not coding, you'll find me on the football ⚽ field or basketball 🏀 court
-
-<br/>
-
-<div align="center">
-  <h2>📄 Professional Journey</h2>
-  <a href="https://manavchillar.xyz/resume">
-    <img src="https://img.shields.io/badge/View_Resume-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white" width="160" height="40"/>
+<!-- 2. Animated Typing Intro -->
+<p align="center">
+  <a href="https://manavchillar.xyz">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+production+AI+%26+SaaS+apps+end-to-end;Next.js+%C2%B7+TypeScript+%C2%B7+tRPC+%C2%B7+Prisma+%C2%B7+pgvector;RAG+search%2C+Text-to-SQL+%26+multi-role+platforms" alt="Typing animation summarizing Manav Chillar's engineering focus" />
   </a>
-</div>
+</p>
 
-## Languages
+<!-- 3. Quick Navigation -->
+<p align="center">
+  <a href="https://manavchillar.xyz"><img src="https://img.shields.io/badge/Portfolio-manavchillar.xyz-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
+  <a href="https://manavchillar.xyz/resume"><img src="https://img.shields.io/badge/Resume-View-10B981?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+  <a href="https://linkedin.com/in/manavchillar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:manavchillar@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<div align="center" >  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" height="35" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" height="35" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" height="35" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" height="35" /></a>
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" height="35" /></a>
+### Shipped Production Platforms
 
-</div>
+| Platform | Role &amp; Outcome | Stack |
+| --- | --- | --- |
+| **[ALUXBOUND](https://aluxbound.com)** | Luxury travel platform &amp; no-code admin panel for destinations, enquiries, and payment links | Next.js, TypeScript, tRPC, Prisma, Neon, Turborepo |
+| **[SmartSodan](https://expertbridge.vercel.app)** *(MVPLabs)* | AI consulting SaaS with OpenAI + RAG chatbot, pgvector hybrid search, Stripe billing &amp; EN/JA/ZH i18n | Next.js 15, React 19, TypeScript, Supabase, Turborepo |
+| **Law Startup** *(Freelance)* | AI legal research platform with knowledge-graph search, document summarization &amp; Q&amp;A | Next.js, Node.js, PostgreSQL, Vector Search |
+| **[The SaaS Company](https://vimeo.com/1103378345?fl=pl&fe=vl)** *(MVPLabs)* | Developer self-service platform shipped in 45 days with Terraform parsing &amp; 30–40% faster builds | React Flow, LLMs, GitHub Apps, Turborepo |
+| **[Datasherlock](https://datasherlock-website.vercel.app/)** *(MVPLabs)* | Natural-language Text-to-SQL dashboard &amp; charts, packaged as a reusable React npm library | React, TypeScript, Text-to-SQL |
 
-## Frameworks, Platforms & Libraries
+### Public Repositories
 
-<div align="center">
-<a href="https://nextjs.org/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" height="35" /></a>
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" height="35" /></a>  
-<a href="https://tailwindcss.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" height="35" /></a>
-<a href="https://reactrouter.com/en/main" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" alt="React Router" height="35" /></a>
-<a href="https://redux.js.org/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" height="35" /></a>  
-<a href="https://expressjs.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js" height="35" /></a>  
-<a href="https://ui.shadcn.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/shadcn/ui-%23000000.svg?style=for-the-badge&logo=shadcnui&logoColor=white" alt="Shadcn UI" height="35" /></a>
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" height="35" /></a>
-<a href="https://mui.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white" alt="MUI" height="35" /></a>
-</div>
+| Project | What It Does | Live / Repo |
+| --- | --- | --- |
+| **smolurlx.xyz** | Secure, customizable URL shortener with auth, custom slugs, analytics, REST API &amp; CLI support | [Repo](https://github.com/MrDXTR/urlshortener) · [Live](https://smolurlx.xyz) |
+| **EquiShare** | Group expense splitter with real-time balances and visual settlement suggestions | [Repo](https://github.com/MrDXTR/EquiShare) · [Live](https://smolurlx.xyz/equishare) |
+| **BetterToDo** | Collaborative real-time kanban task manager with auth | [Repo](https://github.com/MrDXTR/BetterTodo) · [Live](https://smolurlx.xyz/BetterToDo) |
+| **Weather App** | Responsive weather app with hourly/7-day forecasts and animated UI | [Repo](https://github.com/MrDXTR/weatherapp) · [Live](https://smolurlx.xyz/weather) |
+| **DocuLive** | Collaborative rich-text editor with Liveblocks, Clerk, and Lexical | [Repo](https://github.com/MrDXTR/DocuLive) · [Live](https://smolurlx.xyz/docs) |
 
-## Tools and Databases
+### Tech Stack
 
-<div align="center">  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" height="35" /></a>  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" height="35" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" height="35" /></a>
-<a href="https://www.kali.org/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" height="35" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" height="35" /></a>  
-<a href="https://www.canva.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="Canva" height="35" /></a>  
-<a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" height="35" /></a> 
-</div>
+| Layer | Technologies |
+| --- | --- |
+| **Frontend** | <img src="https://svgl.app/library/nextjs_icon_dark.svg" height="16" alt="Next.js" />&nbsp;Next.js &nbsp;&nbsp; <img src="https://svgl.app/library/react_dark.svg" height="16" alt="React" />&nbsp;React &nbsp;&nbsp; <img src="https://svgl.app/library/typescript.svg" height="16" alt="TypeScript" />&nbsp;TypeScript &nbsp;&nbsp; <img src="https://svgl.app/library/javascript.svg" height="16" alt="JavaScript" />&nbsp;JavaScript &nbsp;&nbsp; <img src="https://svgl.app/library/tailwindcss.svg" height="16" alt="Tailwind CSS" />&nbsp;Tailwind CSS &nbsp;&nbsp; <img src="https://svgl.app/library/vite.svg" height="16" alt="Vite" />&nbsp;Vite |
+| **Backend &amp; APIs** | <img src="https://svgl.app/library/nodejs.svg" height="16" alt="Node.js" />&nbsp;Node.js &nbsp;&nbsp; <img src="https://svgl.app/library/expressjs_dark.svg" height="16" alt="Express.js" />&nbsp;Express.js &nbsp;&nbsp; <img src="https://svgl.app/library/trpc.svg" height="16" alt="tRPC" />&nbsp;tRPC &nbsp;&nbsp; <img src="https://svgl.app/library/graphql.svg" height="16" alt="GraphQL" />&nbsp;GraphQL &nbsp;&nbsp; <img src="./assets/readme/icons/grpc.svg" height="16" alt="gRPC" />&nbsp;gRPC &nbsp;&nbsp; <img src="./assets/readme/icons/connectrpc.svg" height="16" alt="ConnectRPC" />&nbsp;ConnectRPC &nbsp;&nbsp; <img src="./assets/readme/icons/rest.svg" height="16" alt="REST" />&nbsp;REST |
+| **Data &amp; Vector** | <img src="https://svgl.app/library/postgresql.svg" height="16" alt="PostgreSQL" />&nbsp;PostgreSQL &nbsp;&nbsp; <img src="https://svgl.app/library/prisma_dark.svg" height="16" alt="Prisma" />&nbsp;Prisma &nbsp;&nbsp; <img src="https://svgl.app/library/supabase.svg" height="16" alt="Supabase" />&nbsp;Supabase &nbsp;&nbsp; <img src="https://svgl.app/library/neon.svg" height="16" alt="NeonDB" />&nbsp;NeonDB &nbsp;&nbsp; <img src="https://svgl.app/library/mysql-icon-dark.svg" height="16" alt="MySQL" />&nbsp;MySQL &nbsp;&nbsp; <img src="./assets/readme/icons/pgvector.svg" height="16" alt="pgvector" />&nbsp;pgvector &nbsp;&nbsp; <img src="https://svgl.app/library/convex.svg" height="16" alt="Convex" />&nbsp;Convex |
+| **AI &amp; LLMs** | <img src="https://svgl.app/library/openai_dark.svg" height="16" alt="OpenAI API" />&nbsp;OpenAI API &nbsp;&nbsp; <img src="./assets/readme/icons/rag.svg" height="16" alt="RAG" />&nbsp;RAG &nbsp;&nbsp; <img src="./assets/readme/icons/text-to-sql.svg" height="16" alt="Text-to-SQL" />&nbsp;Text-to-SQL &nbsp;&nbsp; <img src="./assets/readme/icons/knowledge-graph.svg" height="16" alt="Knowledge Graphs" />&nbsp;Knowledge Graphs &nbsp;&nbsp; <img src="./assets/readme/icons/hybrid-search.svg" height="16" alt="Hybrid Search" />&nbsp;Hybrid Search |
+| **Infra &amp; Design** | <img src="https://svgl.app/library/docker.svg" height="16" alt="Docker" />&nbsp;Docker &nbsp;&nbsp; <img src="https://svgl.app/library/kubernetes.svg" height="16" alt="Kubernetes" />&nbsp;Kubernetes &nbsp;&nbsp; <img src="https://svgl.app/library/terraform.svg" height="16" alt="Terraform" />&nbsp;Terraform &nbsp;&nbsp; <img src="https://svgl.app/library/turborepo-icon-dark.svg" height="16" alt="Turborepo" />&nbsp;Turborepo &nbsp;&nbsp; <img src="https://svgl.app/library/git.svg" height="16" alt="Git" />&nbsp;Git &nbsp;&nbsp; <img src="https://svgl.app/library/github_dark.svg" height="16" alt="GitHub" />&nbsp;GitHub &nbsp;&nbsp; <img src="https://svgl.app/library/figma.svg" height="16" alt="Figma" />&nbsp;Figma &nbsp;&nbsp; <img src="./assets/readme/icons/liveblocks.svg" height="16" alt="Liveblocks" />&nbsp;Liveblocks |
 
-## Connect with me
+### Contribution Activity
 
-<div align="center">
-<a href="https://github.com/mrdxtr" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/manavchillar" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/m.anavv" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>
-<a href="mailto:manavchillar@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" style="margin-bottom: 5px;" />
-</a>
-</div>
+<!-- Contribution Snake (powered by .github/workflows/snake.yml) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MrDXTR/MrDXTR/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MrDXTR/MrDXTR/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/MrDXTR/MrDXTR/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
 
-<br/>
-<br/>
+<p align="center">
+  Open to full-stack &amp; AI engineering opportunities · <a href="mailto:manavchillar@gmail.com">manavchillar@gmail.com</a>
+</p>
 
-<div align="center">
-  <h2>🤝 Let's Connect!</h2>
-</div>
-
-<div align="center">
-<i>Let's build something amazing together! 💡</i>
-</div>
-
-<br/>
-
+<!-- Waving Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:5C258D,100:4389A2&section=footer&reversal=false" width="100%" alt="" />
+</p>
