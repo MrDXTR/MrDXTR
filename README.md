@@ -50,12 +50,12 @@
 
 ### Contribution Activity
 
-<!-- Contribution Snake (powered by .github/workflows/snake.yml) -->
+<!-- Pac-Man Contribution Graph (powered by .github/workflows/pacman.yml) -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MrDXTR/MrDXTR/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MrDXTR/MrDXTR/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/MrDXTR/MrDXTR/output/github-contribution-grid-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MrDXTR/MrDXTR/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MrDXTR/MrDXTR/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man contribution graph animation" src="https://raw.githubusercontent.com/MrDXTR/MrDXTR/output/pacman-contribution-graph.svg" width="100%" />
   </picture>
 </p>
 
